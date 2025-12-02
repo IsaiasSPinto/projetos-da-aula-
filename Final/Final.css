@@ -155,7 +155,7 @@
     width: 980px;
     height: 300px;
     /* background-color: mediumspringgreen; */
-    margin-left:121px;
+    margin-left:145px;
     border-radius: 20px;
     position: static;
     overflow: hidden;
@@ -200,15 +200,6 @@
     top: 0;
     left: 0;
     z-index: -1; ; 
-}
-#conteudoSite {
-    width: 980px;
-    margin: 25px auto 0 auto;
-    position: static;
-    display: flex;
-    gap: 20px;
-    position: static;
-    
 }
 /*parte 1 do texto*/
 #conteudoSite2 {
@@ -325,7 +316,15 @@
 }
 /*final parte 2 do texto*/
 
-      /*parte das 3 divs de compra*/
+/*parte das 4 divs de compra*/
+#conteudoSite {
+    width: 980px;
+    margin: 25px auto 0 auto;
+    position: static;
+    display: flex;
+    gap: 15px;
+    position: static;
+}
 #esquerda {
     position: relative;
     padding-top: 80px;
@@ -487,48 +486,29 @@
     line-height: 500px;
     margin-left: 20px;
 }
-#direita button,#direita-canto button, #meio button, #esquerda button {
-width: 90px;
-    height: 40px;
-    margin: 0 auto;
-    background-color: rgb(175, 0, 172);
-    border: none;
-    padding: 15px;
-    border-radius: 5px;
-    color: #fff;
-    font-size: 16px;
-    margin-left: 15px;
-    margin-right: 15px; 
-    margin-top: 10px;
-    font-family: "Story Script", sans-serif;
-}
-#direita button:hover,#direita-canto button:hover, #meio button:hover, #esquerda button:hover {
-    border-radius: 10px;
-    background-color: rgb(118, 0, 147);
-    cursor: pointer;
-}
+
 #direita-canto .imagem {
     top: -70px; 
     width: 120px;
     height: auto;
 }
-
-.imagem{
+.imagem {
+    width: 120px;
     position: absolute;
-    top: -85px; 
+    top: -70px; 
     left: 55%;
     transform: translateX(-50%);
-    transform-origin: center center;
+    transform-origin: center;
 }
-.imagem img{
-    width: 140px;
+.imagem img {
     height: auto;
-}
-.imagem img:hover {
-    transform: rotate(10deg) scale(1.2); 
     transition: all 0.5s ease-in-out;
 }
-/*final da parte das 3 divs*/
+.imagem img:hover {
+    transform: rotate(10deg) scale(1.2);
+}
+
+/*final da parte das 4 divs*/
 /*parte saúde*/
 #saúde {
     width: 980px;
@@ -608,13 +588,15 @@ width: 90px;
 .ícone img{
     width: 140px;
     height: auto;
+    
 }
 .ícone img:hover {
     
     transform: rotate(10deg) scale(1.2); 
     transition: all 0.5s ease-in-out;
 }
-/*final parte saúde*/
+
+    /*final parte saúde*/
 
 
 .localizacao-jah {
@@ -877,20 +859,31 @@ textarea {
   resize: none;
 }
 
-button {
-  align-self: flex-end;
-  background-color: #4be35a; /* verde claro vibrante */
-  color: #fff;
-  border: none;
-  border-radius: 30px;
-  padding: 12px 40px;
-  font-size: 16px;
-  font-weight: bold;
-  cursor: pointer;
-  transition: 0.3s;
+a.botao-acessar, button {
+  display: inline-block;
+    width: 90px;
+    height: 40px;
+    text-align: center; 
+    line-height: 40px; 
+
+    margin: 0 auto;
+    background-color: rgb(175, 0, 172) !important;
+    border: none;
+    padding: 0; /* REMOVA o padding de 15px para usar o line-height de 40px */
+    border-radius: 5px;
+    color: #fff;
+    font-size: 16px;
+    margin-left: 15px;
+    margin-right: 15px; 
+    margin-top: 10px;
+    font-family: "Story Script", sans-serif;
+    text-decoration: none;
+    cursor: pointer; /* Garante que o cursor de mão apareça */
 }
 
-button:hover {
-  background-color: #35b945;
+a.botao-acessar, button:hover {
+   border-radius: 10px;
+    background-color: rgb(118, 0, 147) !important;
+    cursor: pointer;
 }
 /*final parte do contato*/

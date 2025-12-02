@@ -6,7 +6,7 @@
     <link rel="stylesheet" text="text/css" href="Final.css"/>
     <script src="Final.js"></script> 
     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
-    <title>Estrtura de um site</title>
+    <title>Início</title>
 </head>
 <body>
 
@@ -18,37 +18,37 @@
             <a id="button" href="../Final/Outras paginas/Contato.html"><p>Contato</p></a>
         </div>
         <div id="logo">
-            <img src="../Final/logo-divino.png" alt="Logo do site" \/>
+            <img src="../Final/Imagens/logo-divino (2).png" alt="Logo do site" \/>
         </div>
     </div>
    <div> 
-    <img id="banner" src="../Final/Banner 2.0.png" alt="Banner do site" \/>
+    <img id="banner" src="../Final/Imagens/Banner 2.0.png" alt="Banner do site" \/>
    </div>
    
     <div id="conteudoSite">
         <div id="esquerda">
-            <div class="imagem"><img src="../Final/Açai-img.png" alt="Açaí"></div>
+            <div class="imagem"><img src="../Final/Imagens/Ícone-Açaí.PNG.png" alt="Açaí"></div>
             <h1>Açai</h1> 
             <p> No Divino Açaí, o sabor é só o começo. Cada copo é feito pra recarregar suas energias e adoçar o seu dia do jeito certo. Cremoso, refrescante e irresistível — simplesmente divino.</p>
-        <button href="../Final/Pasta Compra/Açai.html" id="acessar">Mais</button>
+        <button onclick="abriracaihtml()">Mais</button>
         </div>
         <div id="meio">
-            <div class="imagem"><img src="../Final/MilkShake.png" alt="MilkShake"></div>
+            <div class="imagem"><img src="../Final/Imagens/Ícone-MilkShake.PNG.png" alt="MilkShake"></div>
             <h1>MilkShake</h1>
             <p>Mistura perfeita entre cremosidade e sabor. Cada milk shake do Divino é batido na medida certa pra te conquistar no primeiro gole. Refresque-se com prazer em cada camada doce e gelada.</p>
-        <button href="../Final/Pasta Compra/MilkShake.html" id="acessar">Mais</button>
+        <button onclick="abrirMilkhtml()">Mais</button>
             </div>
          <div id="direita">
-            <div class="imagem"><img src="../Final/picolés.png" alt="Picolés"></div>
-            <h1>Picolés</h1> 
-            <p> Coloridos, leves e cheios de sabor. Nossos Picolés trazem o equilíbrio entre frescor, doçura e felicidade,  prontos pra adoçar qualquer momento. Sabor divino em cada picolés</p>
-        <button href="../Final/Pasta Compra/Picolés.html" id="acessar">Mais</button>
+            <div class="imagem"><img src="../Final/Imagens/Ícone-Sundae.PNG.png" alt="Picolés"></div>
+            <h1>Sorvetes</h1> 
+            <p> Coloridos, leves e cheios de sabor. Nossos sorvetes equilibram frescor, doçura e aquela sensação boa de felicidade. Perfeitos pra adoçar qualquer momento — cada sorvete é um pedacinho de paraíso.</p>
+        <button onclick="abrirPicoleshtml()">Mais</button>
         </div>
         <div id="direita-canto">
-            <div class="imagem"><img src="../Final/Cachorro-Quente.png (2).png" alt="Picolés"></div>
+            <div class="imagem"><img src="../Final/Imagens/Ícone-Cachorro.PNG.png" alt="Picolés"></div>
             <h1>Cachorro-Quente</h1> 
             <p> Quentes e cheios de sabor, nossos cachorros-quentes são preparados com combinações que conquistam qualquer paladar. — do simples ao divino</p>
-        <button href="../Final/Pasta Compra/Cachorro-quente.html" id="acessar">Mais</button>
+        <button onclick="abrirCachorrohtml()">Mais</button>
         </div>
     </div>
    
@@ -59,7 +59,7 @@
             <path d="M0,30 C300,70 400,-10 700,30 C1000,70 1140,50 1440,30 L1440,100 L0,100 Z" style="fill: #fff;"></path>
         </svg>
         <div class="ilustracao">
-            <img src="../Final/Localização.png" 
+            <img src="../Final/Imagens/Localização.png" 
                  alt="Celular com mapa de localização" 
                  class="imagem-mapa">
         </div>
@@ -76,5 +76,21 @@
             </a>
         </div>
     </section>
+
+<script>
+    function abriracaihtml() {
+        window.open ('../Final/Pasta Compra/acai.html' , '_blank');
+    }
+    function abrirMilkhtml() {
+        window.open ('../Final/Pasta Compra/MilkShake.html' , '_blank');
+    }
+    function abrirPicoleshtml() {
+        window.open ('../Final/Pasta Compra/Picolés.html' , '_blank');
+    }
+    function abrirCachorrohtml() {
+        window.open ('../Final/Pasta Compra/Cachorro-quente.html' , '_blank');
+    }
+
+</script>
 </body>
 </html>
